@@ -4,10 +4,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FACC15&center=true&vCenter=true&width=500&lines=Developer+%26+Modder;Clash+Royale+Modding;Learning+C%23;Always+Exploring+New+Things" />
 </p>💫 About Me
 
-- 🔭 Currently working on Cool Clash Royale Mod
-- 🌱 Currently learning C#
+- 🔭 Currently working on Clash Royale Mod
+- 🌱 Currently learning c#
 - 💬 Feel free to ask me about anything!
-- 🌐 Website: "clasher.devs.li" (https://clasher.devs.li")
+- 🌐 Website: "clasher.devs.li" (https://clasher.devs.li)
 
 📬 Connect With Me
 
