@@ -1,11 +1,11 @@
 👋 Hey, I'm Clasher
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FACC15&center=true&vCenter=true&width=500&lines=Developer+%26+Modder;Clash+Royale+Modding;Learning+C%23;Always+Exploring+New+Things" />
+  <img src="https://img.shields.io/badge/Welcome%20to%20my%20GitHub-142A4F?style=for-the-badge&logo=github&logoColor=white" />
 </p>💫 About Me
 
 - 🔭 Currently working on Clash Royale Mod
-- 🌱 Currently learning c#
+- 🌱 Currently learning C#
 - 💬 Feel free to ask me about anything!
 - 🌐 Website: [clasher.devs.li](https://clasher.devs.li)
 
